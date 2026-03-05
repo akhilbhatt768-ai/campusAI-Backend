@@ -1,0 +1,12 @@
+pymongo
+python-dotenv
+ipykernel
+urllib3
+langchain
+langgraph
+langchain-community
+tqdm
+sentence-transformers
+langchain_groq
+fastapi[all]
+uvicorn[standard]
